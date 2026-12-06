@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Terms of Use – .ovpn Hub</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            background: #f5f5f5;
+            color: #222;
+            line-height: 1.7;
+        }
+
+        /* ── HEADER ── */
+        header {
+            background: #000;
+            color: #fff;
+            padding: 0;
+            position: relative;
+            overflow: hidden;
+        }
+        header::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background:
+                radial-gradient(ellipse 60% 80% at 50% 120%, rgba(255,144,0,0.18) 0%, transparent 70%),
+                radial-gradient(ellipse 40% 60% at 80% -20%, rgba(255,144,0,0.10) 0%, transparent 60%);
+            pointer-events: none;
+        }
+        .header-inner {
+            position: relative;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 52px 24px 44px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 16px;
+        }
+        .logo-wrap {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+        .logo-text {
+            display: flex;
+            align-items: flex-start;
+            line-height: 1.1;
+        }
+        .logo-text .dot {
+            color: #FF9000;
+            font-size: 2.2em;
+            font-weight: 900;
+            letter-spacing: -1px;
+        }
+        .logo-text .appname {
+            color: #fff;
+            font-size: 2.2em;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+        .header-divider {
+            width: 48px;
+            height: 2px;
+            background: #FF9000;
+            border-radius: 2px;
+        }
+        .header-title {
+            margin: 0;
+            font-size: 1.6em;
+            font-weight: 700;
+            color: #fff;
+            letter-spacing: 0.5px;
+        }
+        .header-badge {
+            display: inline-block;
+            background: rgba(255,144,0,0.12);
+            border: 1px solid rgba(255,144,0,0.35);
+            color: #FF9000;
+            font-size: 0.78em;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            padding: 3px 12px;
+            border-radius: 999px;
+        }
+        .header-bottom-bar {
+            height: 3px;
+            background: linear-gradient(90deg, transparent 0%, #FF9000 40%, #ffb347 60%, transparent 100%);
+        }
+
+        /* ── MAIN ── */
+        main {
+            max-width: 900px;
+            margin: 36px auto;
+            padding: 0 20px 40px;
+        }
+        h2 {
+            border-left: 3px solid #FF9000;
+            padding-left: 12px;
+            margin-top: 36px;
+            margin-bottom: 10px;
+            font-size: 1.15em;
+            color: #111;
+            font-weight: 700;
+        }
+        h3 {
+            margin-top: 22px;
+            font-size: 1em;
+            color: #444;
+            font-weight: 600;
+        }
+        p, li {
+            margin: 8px 0;
+            color: #333;
+        }
+        ul {
+            margin: 8px 0 16px 20px;
+        }
+        a {
+            color: #c97000;
+            text-decoration: none;
+        }
+        a:hover { text-decoration: underline; }
+        code {
+            background: #f0f0f0;
+            padding: 1px 5px;
+            border-radius: 3px;
+            font-size: 0.9em;
+        }
+
+        /* ── FOOTER ── */
+        footer {
+            text-align: center;
+            padding: 24px 20px;
+            font-size: 0.85em;
+            color: #888;
+            border-top: 1px solid #e0e0e0;
+            background: #fafafa;
+        }
+        footer span { color: #FF9000; }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="header-inner">
+        <div class="logo-wrap">
+            <div class="logo-text">
+                <span class="dot">.ovpn</span>
+                <span class="appname">Hub</span>
+            </div>
+        </div>
+        <div class="header-divider"></div>
+        <h1 class="header-title">Terms of Use</h1>
+        <span class="header-badge">Last updated: 2026‑12‑06</span>
+    </div>
+    <div class="header-bottom-bar"></div>
+</header>
+<main>
+    <p><strong>Developer:</strong> One Good Dev</p>
+    <p>These Terms of Use (the "Terms") govern your use of the .ovpn Hub mobile application (the "App"), published on Google Play by One Good Dev ("we", "us"). By installing or using the App, you agree to these Terms. If you do not agree, do not use the App.</p>
+    <p>Nothing in these Terms limits any rights you have as a consumer under the mandatory laws of the country where you live.</p>
+
+    <h2>1. What the App is — and what it is not</h2>
+    <ul>
+        <li>The App is a catalog of publicly available VPN configurations: OpenVPN configuration files (.ovpn) and V2Ray configuration links (VLESS, VMess, Trojan, Shadowsocks, TUIC, Hysteria2).</li>
+        <li>The App lets you browse, filter, test (ping and availability checks), save, share, and hand these configurations over to a separate client application of your choice.</li>
+        <li><strong>The App is not a VPN service.</strong> It does not establish VPN connections, does not route, encrypt, or inspect your internet traffic, and does not operate any VPN servers.</li>
+    </ul>
+
+    <h2>2. Third‑party configurations and servers</h2>
+    <ul>
+        <li>Configurations come from public third‑party sources, such as VPN Gate (University of Tsukuba, <a href="https://www.vpngate.net" target="_blank">vpngate.net</a>) and public V2Ray configuration lists. We do not own, operate, or control these sources or the servers they list.</li>
+        <li>Servers are run by independent volunteers or third parties. They may be slow, go offline at any time, log traffic, or be located in countries with different laws. Test results shown in the App (ping, availability, speed) are estimates at the moment of the check and are not guarantees.</li>
+        <li>We do not verify the identity of server operators and cannot guarantee the security, privacy, or lawfulness of any server. Choose servers with care and review the source's own terms and privacy notes.</li>
+    </ul>
+
+    <h2>3. Third‑party client applications</h2>
+    <p>To connect to a server, you use a separate application, such as OpenVPN for Android or a V2Ray‑compatible client. Those applications are developed by third parties and are governed by their own terms and privacy policies. We are not responsible for how they work, what data they process, or any connection they establish.</p>
+
+    <h2>4. Your responsibilities</h2>
+    <ul>
+        <li>You are responsible for making sure that your use of VPN configurations is lawful where you are. VPN use is restricted or prohibited in some countries.</li>
+        <li>You must not use the App or any configuration obtained through it for unlawful purposes, including fraud, spreading malware, infringing others' rights, harassment, or attacks on networks or services.</li>
+        <li>You must not reverse‑engineer the App except where the law permits it, interfere with its operation, abuse its ads (for example, generating artificial ad clicks or impressions), or resell the App or its content.</li>
+    </ul>
+
+    <h2>5. Free version and advertising</h2>
+    <ul>
+        <li>The App is free to download and use. The free version shows ads served by Google Mobile Ads (AdMob).</li>
+        <li>Some features may ask you to watch an optional rewarded ad. Watching it is your choice; you can skip the feature instead.</li>
+        <li>Ads are provided by third parties. We do not control their content and are not responsible for products or services advertised. Ad personalization and consent are described in our <a href="https://onegooddeveloper-dev.github.io/ovpn-hub/privacy-policy" target="_blank">Privacy Policy</a>.</li>
+    </ul>
+
+    <h2>6. Pro (one‑time purchase)</h2>
+    <ul>
+        <li><strong>What it is.</strong> Pro is an optional one‑time in‑app purchase. It is not a subscription and is not renewed or charged again.</li>
+        <li><strong>What you get.</strong> Pro removes ads and lifts the limits of the free version: unlimited health checks, checking all servers at once, refreshing the list at any time, and connecting without ad gates. The current list of benefits and the price are shown in the App before you buy.</li>
+        <li><strong>Payment.</strong> Payments are processed by Google Play under the <a href="https://play.google.com/about/play-terms/" target="_blank">Google Play Terms of Service</a>. We never receive your payment card details.</li>
+        <li><strong>Licence.</strong> Pro gives you a personal, non‑transferable licence to use the Pro features on devices signed in to the same Google account. You can restore the purchase after reinstalling the App from the Pro screen.</li>
+        <li><strong>Refunds.</strong> Refunds are handled by Google Play under its refund policy. If you have a problem with your purchase, contact us at the email below and we will help.</li>
+        <li><strong>Right of withdrawal (EEA/UK).</strong> Pro is digital content supplied immediately after purchase. Where the law provides a right of withdrawal, it may end once the supply has started with your consent, as shown during checkout. This does not affect your statutory rights if the content is faulty or not as described.</li>
+        <li><strong>Changes.</strong> We keep improving the App. We may change or replace individual features, but we will not remove the core Pro benefits listed above from an existing purchase without a legal or technical reason (for example, a change in Google Play policy or a source becoming unavailable).</li>
+    </ul>
+
+    <h2>7. Intellectual property</h2>
+    <p>The App, its design, code, texts, and graphics belong to us or our licensors. Subject to these Terms, we grant you a personal, non‑exclusive, non‑transferable, revocable licence to use the App on your own devices. Configurations from third‑party sources remain subject to the rights and terms of those sources.</p>
+
+    <h2>8. Availability and changes to the App</h2>
+    <p>We provide the App "as is" and "as available". We may update, change, or suspend the App or any feature, and third‑party sources may stop providing configurations at any time. We do not guarantee that the App, any source, or any server will always be available or error‑free.</p>
+
+    <h2>9. Disclaimer of warranties</h2>
+    <p>To the extent permitted by law, we make no warranties, express or implied, about the App, the configurations it lists, or third‑party servers and applications, including warranties of fitness for a particular purpose, anonymity, security, or uninterrupted access. Some jurisdictions do not allow these exclusions, so they may not fully apply to you.</p>
+
+    <h2>10. Limitation of liability</h2>
+    <p>To the extent permitted by law, we are not liable for any indirect, incidental, or consequential damages, or for loss of data, profits, or privacy, arising from your use of the App, third‑party configurations, servers, or client applications. Our total liability for any claim related to the App is limited to the amount you paid for Pro, if any.</p>
+    <p>Nothing in these Terms excludes or limits liability that cannot be excluded or limited by law, including liability for intent or gross negligence, or your mandatory consumer rights.</p>
+
+    <h2>11. Privacy</h2>
+    <p>How we process data is described in our <a href="https://onegooddeveloper-dev.github.io/ovpn-hub/privacy-policy" target="_blank">Privacy Policy</a>.</p>
+
+    <h2>12. Termination</h2>
+    <p>You can stop using the App at any time by uninstalling it. We may stop providing the App or restrict your access if you materially breach these Terms. Sections that by their nature should survive termination (including 7, 9, 10, and 14) remain in effect.</p>
+
+    <h2>13. Changes to these Terms</h2>
+    <p>We may update these Terms from time to time. We will change the "Last updated" date above and, for material changes, notify you in the App or on our store listing. Changes do not apply retroactively. If you do not agree with the updated Terms, stop using the App.</p>
+
+    <h2>14. Governing law and disputes</h2>
+    <p>These Terms are governed by the laws of Ukraine. If you are a consumer, you also keep the protection of the mandatory laws of your country of residence, and you may bring a claim in the courts where you live. Before going to court, please contact us — most issues can be solved quickly by email.</p>
+
+    <h2>15. Contact us</h2>
+    <ul>
+        <li>Developer: One Good Dev</li>
+        <li>Email: <a href="mailto:one.good.developer@gmail.com">one.good.developer@gmail.com</a></li>
+        <li>Terms of Use URL: <a href="https://onegooddeveloper-dev.github.io/ovpn-hub/terms-of-use" target="_blank">https://onegooddeveloper-dev.github.io/ovpn-hub/terms-of-use</a></li>
+    </ul>
+    <p>The developer's legal name and contact details are also shown on the App's Google Play page.</p>
+
+</main>
+<footer>
+    &copy; 2026 <span>One Good Dev</span> &mdash; .ovpn Hub
+</footer>
+</body>
+</html>
